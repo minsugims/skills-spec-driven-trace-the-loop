@@ -24,15 +24,7 @@ to check your work.
 | Scenario | |
 | Feature | |
 | Code | |
-| Evidence | npm run test:bdd -- --tags @003-US4-AS3
-
-> spec-driven-trace-the-loop@1.0.0 test:bdd
-> cucumber-js --tags @003-US4-AS3
-
-...
-
-1 scenario (1 passed)
-3 steps (3 passed) |
+| Evidence | npm run test:bdd -- --tags @003-US4-AS3: 1 scenario (1 passed) |
 | Not proven by the evidence | the on-call queue is notified |
 
 ## Gaps
