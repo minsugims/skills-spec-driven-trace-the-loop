@@ -29,7 +29,7 @@ to check your work.
 
 ## Gaps
 
-- **Scenario with no automated evidence:**
-- **Why it matters:**
-- **Unconfirmed capability:**
-- **Who could confirm it:**
+- **Scenario with no automated evidence:** 003-US1-AS3
+- **Why it matters:** It will help with organization and remove risk of combining different categories of data and information that may need to be stored separately.
+- **Unconfirmed capability:** The ability to ascertain the difference between an appeal and medical record and to split a fax into these two different documents.
+- **Who could confirm it:** Engineering lead, Product Manager
