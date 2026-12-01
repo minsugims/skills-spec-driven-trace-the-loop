@@ -18,7 +18,7 @@ to check your work.
 ## Trace 2
 
 | Link | What you found |
-| --- | --- |
+|  ID 003-US4-AS3 | --- |
 | Intent |Brief Prompt: "Time prior-authorization requests and appeals; flag expedited ones; alert at half the window." |
 | Requirement | |
 | Scenario | |
@@ -33,7 +33,7 @@ to check your work.
 
 1 scenario (1 passed)
 3 steps (3 passed) |
-| Not proven by the evidence | That an on-call queue was notified |
+| Not proven by the evidence | the on-call queue is notified |
 
 ## Gaps
 
