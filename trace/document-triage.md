@@ -19,13 +19,21 @@ to check your work.
 
 | Link | What you found |
 | --- | --- |
-| Intent | |
+| Intent |Brief Prompt: "Time prior-authorization requests and appeals; flag expedited ones; alert at half the window." |
 | Requirement | |
 | Scenario | |
 | Feature | |
 | Code | |
-| Evidence | |
-| Not proven by the evidence | |
+| Evidence | npm run test:bdd -- --tags @003-US4-AS3
+
+> spec-driven-trace-the-loop@1.0.0 test:bdd
+> cucumber-js --tags @003-US4-AS3
+
+...
+
+1 scenario (1 passed)
+3 steps (3 passed) |
+| Not proven by the evidence | That an on-call queue was notified |
 
 ## Gaps
 
